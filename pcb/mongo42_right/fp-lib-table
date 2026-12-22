@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "kelvin-parts")(type "KiCad")(uri "${KIPRJMOD}/libs/kelvin-parts.pretty")(options "")(descr "LCSC footprints imported via Kelvin"))
+  (lib (name "Mongo42")(type "KiCad")(uri "${KIPRJMOD}/libs/Mongo42.pretty")(options "")(descr "MONGO-42 custom keyboard footprints"))
+)

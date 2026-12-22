@@ -1,0 +1,6 @@
+config SHIELD_MONGO42_LEFT
+    def_bool $(shields_list_contains,mongo42_left)
+
+config SHIELD_MONGO42_RIGHT
+    def_bool $(shields_list_contains,mongo42_right)
+

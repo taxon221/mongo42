@@ -1,0 +1,5 @@
+.DS_Store
+~*.lck
+.history/
+.pre_uart_history/
+old_fab/

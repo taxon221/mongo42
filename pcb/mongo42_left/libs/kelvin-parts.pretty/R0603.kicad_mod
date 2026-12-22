@@ -1,0 +1,200 @@
+(footprint "R0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for 0603WAF4701T5E, LCSC C23162")
+	(tags "Resistors C23162 C25804")
+	(property "Reference" "REF**"
+		(at 0 -1.54 0)
+		(layer "F.SilkS")
+		(uuid "76ed2494-59cb-468b-b948-a77480754ec5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "R0603"
+		(at 0 1.54 0)
+		(layer "F.Fab")
+		(uuid "f2aa77aa-8134-43ee-97ac-b3a4ce34f137")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3155de70-1a33-402d-9a0e-0be13ed2ee31")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2b05bae8-56e2-47c8-93be-87a721ec60df")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.385 -0.66)
+		(end -0.4262 -0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2685ce0e-8af3-49f7-9a11-e9190d379eaf")
+	)
+	(fp_line
+		(start -1.385 0.66)
+		(end -1.385 -0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ccd0753e-6c56-4bda-9ec4-a93954c87ded")
+	)
+	(fp_line
+		(start -0.4262 0.66)
+		(end -1.385 0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b7244eda-d288-4cb0-9173-8e14a237e49d")
+	)
+	(fp_line
+		(start 0.4262 0.66)
+		(end 1.385 0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "24118f62-961f-4547-9dc1-d48097dac1e4")
+	)
+	(fp_line
+		(start 1.385 -0.66)
+		(end 0.4262 -0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b0ef4fff-0857-433d-b744-0cc2bae60dea")
+	)
+	(fp_line
+		(start 1.385 0.66)
+		(end 1.385 -0.66)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5c2001f0-0ed8-46b3-b10e-8621479bff0e")
+	)
+	(fp_poly
+		(pts
+			(xy -1.195 0.45) (xy -0.395 0.45) (xy -0.345 0.4) (xy -0.345 0.172) (xy -0.715 0.172) (xy -0.715 -0.158)
+			(xy -0.345 -0.158) (xy -0.345 -0.4) (xy -0.395 -0.45) (xy -1.195 -0.45) (xy -1.245 -0.4) (xy -1.245 0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "5fdb2e0f-1a86-4312-892f-ea639f3780d3")
+	)
+	(fp_poly
+		(pts
+			(xy 1.195 -0.45) (xy 0.395 -0.45) (xy 0.345 -0.4) (xy 0.345 -0.172) (xy 0.715 -0.172) (xy 0.715 0.158)
+			(xy 0.345 0.158) (xy 0.345 0.4) (xy 0.395 0.45) (xy 1.195 0.45) (xy 1.245 0.4) (xy 1.245 -0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Paste")
+		(uuid "6e768f3d-6c62-4079-84bb-b1fa6e0fce7f")
+	)
+	(fp_rect
+		(start -1.47 -0.74)
+		(end 1.47 0.74)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "8d451e15-de0c-42fc-9881-c0ea1ce31c56")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 0.4) (xy -0.8 -0.4) (xy 0.8 -0.4) (xy 0.8 0.4)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4286835e-85eb-4a38-bc68-e87e554a79d3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "8a37b959-eb02-4aa0-8bed-3d6f795b2f11")
+		(effects
+			(font
+				(size 0.290909 0.290909)
+				(thickness 0.043636)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.7534 0)
+		(size 0.8065 0.864)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 0)
+		(uuid "4b20f563-ecbe-4da0-b453-186e6b4e6d04")
+	)
+	(pad "2" smd rect
+		(at 0.7534 0)
+		(size 0.8065 0.864)
+		(layers "F.Cu" "F.Mask")
+		(thermal_bridge_angle 0)
+		(uuid "4a7bc8b3-8a54-4806-a27b-e1eef7126737")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/R0603_e52f1788.step"
+		(offset
+			(xyz 0 0.005 0.01)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 -90)
+		)
+	)
+)

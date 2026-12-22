@@ -1,0 +1,7 @@
+MONGO-42 R4 Left — 2L, 1.6 mm FR4, 1 oz, ENIG. Install all BOM parts; no firmware/enclosure.
+- U1A/U1B: MAC8 XB-3-3.5-12P spring headers on top, 15.24 mm spacing, solder PCB side only.
+- J1: Hong Cheng C56314283 (sprung) on top, face projects 2.0 mm toward seam.
+- J3: 1x4 female OLED socket on top (GND, 3V3, SCL, SDA left-to-right with USB at rear).
+- J2: JST-PH on bottom (pin 1 = +, pin 2 = GND).
+- SW22: Bailey MSK12C02-GB1.5 on bottom, actuator facing rear USB edge.
+- SW1-SW21: Kailh Choc v1 sockets on bottom (no silk refs); CPL XY = paste midpoint, unmirrored, CCW from top.
