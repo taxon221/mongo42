@@ -1,67 +1,61 @@
-# Assembly, BOM & Pinouts
+# Ordering and assembly
 
-## Buy separately
+![Right board, underside](board.png)
 
-| Qty | Part | Notes |
-| ---: | --- | --- |
-| 2 | [nice!nano v2](https://nicekeyboards.com/docs/nice-nano/pinout-schematic/) | Headerless (presses onto spring headers) |
-| 1 | [1.3" SH1106 OLED](https://thepihut.com/products/1-3-oled-display-module-128x64) | 128×64, I²C `0x3C`, pre-soldered 4-pin (`GND VCC SCL SDA`) |
-| 1 | [Azoteq TPS43-201A-S](https://www.digikey.com/en/products/detail/azoteq-pty-ltd/TPS43-201A-S/7164940) | Bare ZIF module (`AZC279B02`) |
-| 2 | 3.7V LiPo battery | Protected, ≥100 mA charge, ≤13×32×3.5 mm, PH 2.0 (pin 1 = `+`) |
-| 42 | Kailh Choc v1 switches & keycaps | 1u, 18×17 mm spacing |
-| 1 | Touchpad FFC | GCT `05-06-D-0030-A-4-06-4-G` (30 mm, 6-pin, 0.5 mm, opposite-side) |
+## 1. Boards (PCBWay)
 
-## Ordering (PCBWay)
+Upload the Gerbers, BOM and CPL from `pcb/production/left` and `pcb/production/right`. Settings: 4 layers, 1.6 mm, 1 oz, ENIG, assembly on both sides. Paste this into the order notes:
 
-- **PCBA:** Upload `pcb/production/left/` and `pcb/production/right/` (Gerber ZIP, BOM, CPL, `Assembly.txt`). 2-layer, 1.6 mm FR4, 1 oz, ENIG; bottom SMT + top TH (right also uses top SMT for `J3`).
-- **Case:** Print the four `case/mongo42_*.step` shells in MJF PA12 matte black.
-  - 10× M2×2.5 brass heat-set inserts (flush in lid bosses) + 10× M2×10 extra-low head screws
-  - 4× Ø4×1.5 mm NdFeB disc magnets (opposing poles across seam)
-  - `case/oled_lens.dxf` (0.8 mm smoke PMMA) + `case/tps43_cover.dxf` (0.7 mm matte black polycarbonate)
-- **Magnetic cable (optional, for separated wired split):** 300 mm 5-wire (30 AWG) signal cable using `C56314283` + `C56314411` and `case/extension_*_end.step`.
+> SW1–SW21 are Kailh Choc v1 hot-swap sockets (CPG135001S30), on the bottom. Solder sockets only, no switches. CPL position is the midpoint of the two solder pads.
+> Left DS1: solder the OLED on the 1×4 header (HDR1), glass facing up, pin 1 = GND.
+> J3: magnetic connector on the top side, face toward the board edge.
+> After assembly, program `nice_nano_bootloader-0.11.0_s140_6.1.1.hex` through J5 (SWD, nRF52840, chip may need a recover/erase first).
 
-## Key board parts
+Send the `.hex` from `firmware/dist/` with the order. Without this step the boards will not show up over USB.
 
-| Location | Part |
-| --- | --- |
-| Left J1 (sprung) | Hong Cheng `HC-CX-PH254-1x5PW-4050B` ([C56314283](https://www.lcsc.com/product-detail/C56314283.html)) |
-| Right J1 (flat) | Hong Cheng `HC-CX-FH254-1x5PW-4040B` ([C56314411](https://www.lcsc.com/product-detail/C56314411.html)) |
-| Right J3 (FPC) | XUNPU `FPC-05FB-6PH20` ([C2856827](https://www.lcsc.com/product-detail/C2856827.html)) |
-| Controller headers | MAC8 `XB-3-3.5-12P` spring headers |
-| Power switch | Bailey `MSK12C02-GB1.5` |
+## 2. Case
 
-## Build order
+- Print `mongo42_*_top` and `mongo42_*_bottom` in MJF PA12, black.
+- Cut `panel.step` twice from 0.8 mm sheet: smoked acrylic (screen) and matte black polycarbonate (touchpad).
 
-1. **Controllers:** Press bare `nice!nano v2` onto the spring headers (USB at rear, components up; leave the two rear `B-/B+` holes empty).
-2. **Flash:** Plug in one half via USB-C, double-tap `SW23`, drop `firmware/dist/mongo42_left.uf2` or `mongo42_right.uf2`.
-3. **Switches:** Seat Choc switches through the top shell into the PCB sockets (support from below).
-4. **OLED (left):** Verify `GND VCC SCL SDA` left-to-right (USB at rear) and plug into `J3`.
-5. **Touchpad (right):** Point edge notch right toward the keys, connect the 30 mm FFC to the sensor ZIF and `J3` (above PCB), test before taping down.
-6. **Batteries & close:** Verify PH 2.0 polarity (pin 1 `+`, pin 2 `GND`), switch `SW22` off, seat packs, fasten 5× M2×10 screws per half.
+## 3. Buy separately
 
-![Touchpad ribbon](ribbon.png)
+| Qty | Part |
+| ---: | --- |
+| 1 | Azoteq TPS43-201A-S touchpad |
+| 1 | Ribbon, GCT `05-06-D-0030-A-4-06-4-G` |
+| 2 | LiPo, protected, max 30 × 30 × 3.5 mm, 1.25 mm 2-pin plug |
+| 42 | Choc v1 switches and 1u keycaps (18 × 17 mm spacing) |
+| 6 | Magnets, 10 × 4 × 2 mm |
+| 10 | M2 × 10 thread-forming screws, low head |
+| 10 | Rubber feet, 8 mm |
+| 1 | USB-C to USB-C cable, USB 2.0, for the wired link |
 
-## Pinouts
+**Check battery polarity before plugging in.** `+` and `−` are marked next to J4; 1.25 mm plugs are sold both ways round.
 
-### Magnetic link (`J1`)
+## 4. Build
 
-| Left J1 | Right J1 | Signal |
-| ---: | ---: | --- |
-| 1 | 5 | Left detect (`P0.09`) → Right GND |
-| 2 | 4 | Left TX (`P0.31`) → Right RX (`P0.29`) |
-| 3 | 3 | GND |
-| 4 | 2 | Left RX (`P0.29`) ← Right TX (`P0.31`) |
-| 5 | 1 | Left GND ← Right detect (`P0.09`) |
+1. Glue three magnets into each top shell. The two halves must attract.
+2. Plug in the `USB` port, double-tap reset, and drop `mongo42_left.uf2` or `mongo42_right.uf2` onto the drive.
+3. Right half: push the ribbon into J6.
+4. Lift the board into the top shell. Bring the ribbon up through the opening, connect the touchpad and test it.
+5. Stick the panels on.
+6. Tape the battery down in its corner marks, plug it in, and close with five screws.
+7. Push in switches and keycaps.
 
-Extension cable: wired straight-through (`L1–5` → `R5–1`), no power lines.
+## Ports
 
-### Touchpad (`TPS43` → `Right J3`)
+- `USB`: computer and charging. One cable charges both halves while they are linked.
+- `LINK`: cable to the other half. Carries serial, not USB, so it does nothing in a computer.
+- The switch turns the keyboard off. It still charges when off.
 
-| TPS43 | Signal | Right J3 | MCU |
-| ---: | --- | ---: | --- |
-| 1 | RDY | 6 | U1.11 |
-| 2 | NRST | 5 | U1.12 |
-| 3 | GND | 4 | GND |
-| 4 | VDDHI | 3 | +3V3 |
-| 5 | SCL | 2 | U1.6 |
-| 6 | SDA | 1 | U1.5 |
+## Pins
+
+| Signal | Left | Right |
+| --- | --- | --- |
+| Link TX / RX / detect | P1.09 / P0.12 / P0.07 | P0.24 / P0.13 / P0.22 |
+| I²C SDA / SCL | P0.05 / P0.08 | P0.05 / P0.08 |
+| Touchpad RDY / NRST | – | P1.09 / P0.12 |
+| Battery sense | P0.04 | P0.04 |
+
+J3, back to front on both halves: 5 V, GND, A (left TX), B (right TX), detect.

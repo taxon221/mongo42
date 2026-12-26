@@ -1,0 +1,249 @@
+(footprint "LED0603-RD_GREEN"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for 19-217/GHC-YR1S2/6T, LCSC C2986059")
+	(tags "Light Emitting Diodes (LED) C2986059")
+	(property "Reference" "REF**"
+		(at -0.05 -1.64 0)
+		(layer "F.SilkS")
+		(uuid "43c0e640-a0f0-4fc7-ae5b-e08c8931fbfe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED0603-RD_GREEN"
+		(at -0.05 1.63 0)
+		(layer "F.Fab")
+		(uuid "20037899-1d02-4884-8393-749665f7ff90")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "87b4dd5f-6409-448b-935d-56bc6ef4e8e9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b422054-edf7-4216-aee5-b45ddb67e858")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.49 -0.3542)
+		(end -1.49 0.3457)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f7e3808d-7843-4b91-bbb0-0e56cf2e14ac")
+	)
+	(fp_line
+		(start -1.3727 -0.5716)
+		(end -1.19 -0.7543)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b6a551af-6bd9-49bd-a08b-e91cfaaeeb26")
+	)
+	(fp_line
+		(start -1.3574 0.5784)
+		(end -1.19 0.7458)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "79adc597-0aa8-4ded-a48a-8b62388b81d1")
+	)
+	(fp_line
+		(start -0.14 -0.7543)
+		(end -1.19 -0.7543)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e361e879-01d1-4a45-b236-d9dd1d934444")
+	)
+	(fp_line
+		(start -0.14 0.7458)
+		(end -1.19 0.7458)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "910efa9c-a9b8-43b2-806a-388cf96adf53")
+	)
+	(fp_line
+		(start 0.24 -0.7566)
+		(end 1.39 -0.7566)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d622505a-2d61-4e10-9cf9-efabd7b793d0")
+	)
+	(fp_line
+		(start 0.24 0.7436)
+		(end 1.39 0.7436)
+		(stroke
+			(width 0.15)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "47947bd8-f07e-4564-8770-45e5ddb67925")
+	)
+	(fp_poly
+		(pts
+			(xy -1.07 -0.0615)
+			(xy -0.53 -0.0615)
+			(xy -0.53 0.0685)
+			(xy -1.07 0.0685)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "1f9e570a-365e-4bd3-a0e8-8e1fe9d4d124")
+	)
+	(fp_poly
+		(pts
+			(xy -0.3 -0.4)
+			(xy -0.3 0.4)
+			(xy -0.1 0.4)
+			(xy -0.1 -0.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "504cf423-bfa6-43f2-bf50-cc3c0cf44f04")
+	)
+	(fp_poly
+		(pts
+			(xy 0.5289 -0.0684)
+			(xy 1.0689 -0.0684)
+			(xy 1.0689 0.0616)
+			(xy 0.5289 0.0616)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "80132873-f510-4235-85dd-a027d95a7c25")
+	)
+	(fp_poly
+		(pts
+			(xy 0.735 0.2671)
+			(xy 0.735 -0.2729)
+			(xy 0.865 -0.2729)
+			(xy 0.865 0.2671)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "8fc29f28-896f-44b8-874f-8d103407868b")
+	)
+	(fp_rect
+		(start -1.57 -0.84)
+		(end 1.47 0.83)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cc72b520-5b91-4c4b-a6fd-a1037a44feb4")
+	)
+	(fp_poly
+		(pts
+			(xy -0.8 0.4)
+			(xy -0.8 -0.4)
+			(xy 0.8 -0.4)
+			(xy 0.8 0.4)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "4cf91fd6-a5cc-483d-bdb1-5aea21cf6670")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f5c8a5cb-a035-4839-9174-8dedad3dc07d")
+		(effects
+			(font
+				(size 0.290909 0.290909)
+				(thickness 0.043636)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -0.8 0.0034 90)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e5c89979-5547-42f7-907f-67d0d00b0a22")
+	)
+	(pad "2" smd rect
+		(at 0.8 -0.0035 90)
+		(size 0.8 0.8)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "26a5dee1-1894-4d6a-97a0-4252173fe9fc")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/LED0603-RD_GREEN_2027de45.step"
+		(offset
+			(xyz 0 -0.005 0.01)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

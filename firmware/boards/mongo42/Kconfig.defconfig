@@ -1,0 +1,44 @@
+if BOARD_MONGO42_LEFT
+
+config ZMK_KEYBOARD_NAME
+    default "MONGO-42"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_DISPLAY
+    default y
+
+endif
+
+if BOARD_MONGO42_LEFT || BOARD_MONGO42_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+config BT_CTLR
+    default BT
+
+config I2C
+    default y
+
+config INPUT
+    default y
+
+config ZMK_POINTING
+    default y
+
+config ZMK_SLEEP
+    default y
+
+config ZMK_IDLE_SLEEP_TIMEOUT
+    default 900000
+
+if USB_DEVICE_STACK
+
+config USB_NRFX
+    default y
+
+endif
+
+endif

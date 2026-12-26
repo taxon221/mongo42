@@ -1,0 +1,9 @@
+boards:
+  - name: mongo42_left
+    vendor: mongo42
+    socs:
+      - name: nrf52840
+  - name: mongo42_right
+    vendor: mongo42
+    socs:
+      - name: nrf52840

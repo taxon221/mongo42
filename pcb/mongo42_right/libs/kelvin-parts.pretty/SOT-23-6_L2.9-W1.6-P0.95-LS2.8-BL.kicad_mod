@@ -1,0 +1,193 @@
+(footprint "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for SRV05-4, LCSC C558418")
+	(tags "TVS C558418 C7519")
+	(property "Reference" "REF**"
+		(at 0 -2.77 0)
+		(layer "F.SilkS")
+		(uuid "fec59cc9-a098-4d75-9809-8dd7bcf11b83")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+		(at 0 2.52 0)
+		(layer "F.Fab")
+		(uuid "127e6675-630d-486d-b7df-c1b882b51de0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "90e0c184-6202-4bee-a911-c2a61affe563")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "949f7965-7e32-4e88-a595-41418ecd0aee")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.8892 -1.5392)
+		(end 0.8892 -1.5392)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "16ad5d75-9a28-4225-acc9-b552d999e678")
+	)
+	(fp_line
+		(start -0.8892 1.5392)
+		(end 0.8892 1.5392)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4dc5ddea-1eef-482a-8053-212bbd960436")
+	)
+	(fp_circle
+		(center -1.3015 -1.6683)
+		(end -1.3015 -1.5182)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "1699d01e-f153-4ff7-a9df-441977b72433")
+	)
+	(fp_circle
+		(center -1.68 -0.92)
+		(end -1.68 -0.82)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "4c10a2c9-5e8d-48b0-9011-7c06905fb864")
+	)
+	(fp_rect
+		(start -1.94 -1.97)
+		(end 1.94 1.72)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1bf96e1d-e945-4fbd-aa1a-fb88af0e26cd")
+	)
+	(fp_poly
+		(pts
+			(xy 0.813 -1.463)
+			(xy 0.813 1.463)
+			(xy -0.813 1.463)
+			(xy -0.813 -1.463)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b3066127-cca9-4a1f-a5d4-a7c2e1867341")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "a9f0370f-0a13-4d8a-9859-fcf3c5f6f0ed")
+		(effects
+			(font
+				(size 0.532 0.532)
+				(thickness 0.0798)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.1491 -0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "e218717a-62a8-43ed-b26b-9c14072561d6")
+	)
+	(pad "2" smd rect
+		(at -1.1491 0 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "9fcde638-2778-4159-a9f6-c903f221f0f8")
+	)
+	(pad "3" smd rect
+		(at -1.1491 0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "d7a4e3e6-9657-46ba-bd92-517f93e3b1d7")
+	)
+	(pad "4" smd rect
+		(at 1.1491 0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "33892bbb-e6f3-410a-a549-4e27be591f98")
+	)
+	(pad "5" smd rect
+		(at 1.1491 0 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "808bc97e-1727-4a95-a4e3-e405b4090f4a")
+	)
+	(pad "6" smd rect
+		(at 1.1491 -0.95 270)
+		(size 0.532 1.072)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "2b0911c1-4064-4e6e-95b3-de247b84d7bf")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95_9bf3d083.step"
+		(offset
+			(xyz -0.965 -0.838 0.049)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

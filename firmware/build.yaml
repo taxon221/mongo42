@@ -1,7 +1,6 @@
 include:
-  - board: nice_nano//zmk
-    shield: mongo42_left
-  - board: nice_nano//zmk
-    shield: mongo42_right
-  - board: nice_nano//zmk
+  - board: mongo42_left
+  - board: mongo42_right
+  - board: mongo42_left
     shield: settings_reset
+    artifact-name: settings_reset

@@ -1,0 +1,195 @@
+(footprint "TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for RT9080-33GJ5, LCSC C841192")
+	(tags "Linear Voltage Regulators (LDO) C841192")
+	(property "Reference" "REF**"
+		(at 0 -2.77 0)
+		(layer "F.SilkS")
+		(uuid "1c6a28bb-81cc-413a-9ace-00bc5bb9da38")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TSOT-23-5_L2.9-W1.6-P0.95-LS2.8-BL"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(uuid "e7685e5d-7219-4588-90fb-fbe68e021b6d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9183a1c0-33c5-40e6-83b0-a800c1a84e54")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d0a2b8fe-c383-47b2-884e-998c90244b19")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.9012 -1.5512)
+		(end 0.9012 -1.5512)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0f4d6e99-972e-457f-bb59-f39e07717b53")
+	)
+	(fp_line
+		(start -0.9012 1.5512)
+		(end 0.9012 1.5512)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0196d774-d7c2-4061-8e13-5e79f345e247")
+	)
+	(fp_line
+		(start 0.9012 0.455)
+		(end 0.9012 -0.455)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0a0cb261-3f5b-4ad0-8722-3aeab8ea3ea4")
+	)
+	(fp_circle
+		(center -1.3 -1.6683)
+		(end -1.3 -1.5182)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "380ddb81-ce26-4bc3-a490-afc2471de403")
+	)
+	(fp_circle
+		(center -1.651 -1.016)
+		(end -1.651 -0.9159)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "c5bb4362-69c8-4b93-8464-9d15cc4ecf29")
+	)
+	(fp_rect
+		(start -1.93 -1.97)
+		(end 1.93 1.7)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "7090f55f-2117-48a3-940a-6a37851e3948")
+	)
+	(fp_poly
+		(pts
+			(xy 0.825 -1.45)
+			(xy 0.825 1.45)
+			(xy -0.825 1.45)
+			(xy -0.825 -1.45)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "181938d3-0ecb-4ed3-b5b5-c12a423118ed")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(uuid "2f3ea9ce-ca36-40ed-977f-9db532b2ebbe")
+		(effects
+			(font
+				(size 0.527272 0.527272)
+				(thickness 0.07909)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.1476 -0.95 270)
+		(size 0.532 1.045)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "51a9d9ab-b0c4-4857-ba38-c7dcebcfa8de")
+	)
+	(pad "2" smd rect
+		(at -1.1476 0 270)
+		(size 0.532 1.045)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "cc588af7-0d73-453e-a193-36372d2504ca")
+	)
+	(pad "3" smd rect
+		(at -1.1476 0.95 270)
+		(size 0.532 1.045)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "91899bd1-8c39-46dc-a39f-b8a59899712d")
+	)
+	(pad "4" smd rect
+		(at 1.1476 0.95 270)
+		(size 0.532 1.045)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "31ed2964-83c1-4306-8eb3-48fb65313890")
+	)
+	(pad "5" smd rect
+		(at 1.1476 -0.95 270)
+		(size 0.532 1.045)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a8437971-8518-453c-b0cc-8e7e782ca202")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95_c8991fbb.step"
+		(offset
+			(xyz -1.213 3.506 -0.051)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

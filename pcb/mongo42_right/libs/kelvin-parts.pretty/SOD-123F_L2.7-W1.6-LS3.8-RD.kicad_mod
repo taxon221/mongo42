@@ -8,7 +8,7 @@
 	(property "Reference" "REF**"
 		(at 0 -1.85 0)
 		(layer "F.SilkS")
-		(uuid "d29c3f70-7951-4e72-8d33-937eb781177c")
+		(uuid "d247c5f0-62c2-41ca-b7ed-3e52b2ee8c02")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "SOD-123F_L2.7-W1.6-LS3.8-RD"
 		(at 0 1.85 0)
 		(layer "F.Fab")
-		(uuid "a024c012-ee27-4b08-bcc4-608594f07430")
+		(uuid "2f4c50a4-f919-4c51-92d5-08b1a469cc8d")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8085c6bb-d415-4375-af58-6f9e1de4b29a")
+		(uuid "81d2faff-bc62-4ba5-994f-95066f155c7a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8f4ab6c1-08ec-4fff-9804-9459b02a8081")
+		(uuid "4f5bff6d-7297-4669-8270-29ec816d805e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "f9074cfc-1a6c-44ad-8ade-c610ef84679a")
+		(uuid "9fcc6dc3-3d99-4086-87f8-4a6f0417d2e1")
 	)
 	(fp_line
 		(start -1.3762 0.9263)
@@ -69,7 +69,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "43ab8908-1a65-43d6-82b1-12e7caddd31c")
+		(uuid "7f133f04-f09f-4a74-af42-50ca861e3122")
 	)
 	(fp_line
 		(start -0.9167 -0.8761)
@@ -79,35 +79,14 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "4cff3b88-114f-403b-b60e-9a09d824de38")
+		(uuid "2ca095a5-cf6f-40eb-a408-62bd7633df6f")
 	)
 	(fp_poly
 		(pts
-			(xy -1.3 -1.0023) (xy -1.3 -0.6823) (xy -1.605 -0.6823) (xy -1.605 -1.0023)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "3dbdf006-67ec-4c01-826b-e50a4ec0da30")
-	)
-	(fp_poly
-		(pts
-			(xy -1.3 1.0025) (xy -1.3 0.6825) (xy -1.605 0.6825) (xy -1.605 1.0025)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill yes)
-		(layer "F.SilkS")
-		(uuid "c8852274-f102-4a7f-84df-c26fd66392b1")
-	)
-	(fp_poly
-		(pts
-			(xy -2.0319 -0.1269) (xy -2.0319 0.065) (xy -1.264 0.065) (xy -1.264 -0.1269)
+			(xy -2.0319 -0.1269)
+			(xy -2.0319 0.065)
+			(xy -1.264 0.065)
+			(xy -1.264 -0.1269)
 		)
 		(stroke
 			(width 0)
@@ -115,11 +94,14 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "38958eb4-2590-4c51-af4f-a35cafede5aa")
+		(uuid "520fede0-cc6c-4b97-80c6-0240df4e7368")
 	)
 	(fp_poly
 		(pts
-			(xy 1.7471 0.3841) (xy 1.555 0.3841) (xy 1.555 -0.3839) (xy 1.7471 -0.3839)
+			(xy 1.7471 0.3841)
+			(xy 1.555 0.3841)
+			(xy 1.555 -0.3839)
+			(xy 1.7471 -0.3839)
 		)
 		(stroke
 			(width 0)
@@ -127,11 +109,14 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "887b0f35-4289-4016-ba78-afc40fb2854d")
+		(uuid "96246431-573e-416c-8027-a017ebcf25f6")
 	)
 	(fp_poly
 		(pts
-			(xy 2.035 -0.0959) (xy 2.035 0.0961) (xy 1.2671 0.0961) (xy 1.2671 -0.0959)
+			(xy 2.035 -0.0959)
+			(xy 2.035 0.0961)
+			(xy 1.2671 0.0961)
+			(xy 1.2671 -0.0959)
 		)
 		(stroke
 			(width 0)
@@ -139,7 +124,7 @@
 		)
 		(fill yes)
 		(layer "Dwgs.User")
-		(uuid "7ea7ca41-e1e7-4de6-9a7f-5459c705e325")
+		(uuid "6686d5dd-f79d-4962-85f9-4dfb6c725b64")
 	)
 	(fp_rect
 		(start -2.54 -1.05)
@@ -150,11 +135,14 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "18e95bb5-0f89-4e6d-8c20-143712e66a4d")
+		(uuid "fc86e925-1cea-44fe-85ef-fe75c859dc82")
 	)
 	(fp_poly
 		(pts
-			(xy -1.35 0.8) (xy -1.35 -0.8) (xy 1.35 -0.8) (xy 1.35 0.8)
+			(xy -1.35 0.8)
+			(xy -1.35 -0.8)
+			(xy 1.35 -0.8)
+			(xy 1.35 0.8)
 		)
 		(stroke
 			(width 0.1)
@@ -162,12 +150,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "8c19f2be-fcbe-40ab-86bb-20561b323598")
+		(uuid "8058ea34-320c-4162-81d3-cbb4611b1626")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "43081dfa-a4f5-4eaf-9d73-98b87d5ce4de")
+		(uuid "349f31b7-a93e-4774-8251-d1945f7ca58f")
 		(effects
 			(font
 				(size 0.490909 0.490909)
@@ -181,7 +169,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "0973247f-7488-4c15-90eb-1a929394e478")
+		(uuid "cd673308-1538-4ef7-bc0e-e30ef9302bb6")
 	)
 	(pad "2" smd rect
 		(at 1.735 0)
@@ -189,7 +177,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "a74f89f1-2e07-4430-a995-4f7238b401fe")
+		(uuid "7797db28-8bd1-49fb-aac8-39e61a34cac3")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/SOD-123F_L2.7-W1.6-LS3.8-RD_b88786d4.step"

@@ -3,12 +3,12 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "Land pattern for CC0603KRX7R7BB104, LCSC C108079")
-	(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C108079 C1592")
+	(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
+	(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
 	(property "Reference" "REF**"
 		(at 0 -1.64 0)
 		(layer "F.SilkS")
-		(uuid "c10dc59d-f09d-4831-88a7-03743ba7c4d8")
+		(uuid "edc51089-b0c1-4bfd-bef5-92124ec8d7a0")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 	(property "Value" "C0603"
 		(at 0 1.64 0)
 		(layer "F.Fab")
-		(uuid "87ed497b-7649-4321-bfd5-1794d18d05e4")
+		(uuid "209865fd-b423-4419-8e89-cc5b88b61aa6")
 		(effects
 			(font
 				(size 1 1)
@@ -31,7 +31,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ef817bcf-f083-4b63-9b71-d7550df7900a")
+		(uuid "fc82f4bd-f0ed-401a-a6ae-9a3871d7bbcd")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -42,7 +42,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "8a39755d-b382-48c5-b019-23d9b1845894")
+		(uuid "84edf432-515a-4cd6-8390-1782ff69cc1e")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -59,7 +59,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e52f4726-1487-4bf4-9bb5-463da923f9f7")
+		(uuid "510f14db-ae7a-46cd-9832-f241b143ac92")
 	)
 	(fp_line
 		(start -0.28 -0.71)
@@ -69,7 +69,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "4d24fe8a-2a99-4cff-a3c9-9b708dba3e74")
+		(uuid "05d564e3-39ab-4300-8c85-1acd2758774e")
 	)
 	(fp_line
 		(start -0.28 0.71)
@@ -79,7 +79,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "781c80e2-cc37-4499-afaf-5ecfc8fa3773")
+		(uuid "487f9f11-6177-4698-95c7-ea0544c104a0")
 	)
 	(fp_line
 		(start 0.28 -0.71)
@@ -89,7 +89,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "87830e44-80f1-43ae-8f22-70ffced244a3")
+		(uuid "d0c31561-20dc-4124-a2ab-737a43724158")
 	)
 	(fp_line
 		(start 0.28 0.71)
@@ -99,7 +99,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "4116c4a4-73dd-440f-80c1-d4e4cf65fcfd")
+		(uuid "7a0e6b4a-b85e-42bd-b950-3e5d5478646c")
 	)
 	(fp_line
 		(start 1.39 -0.4)
@@ -109,7 +109,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "9cdb2f6a-0e4b-4511-bea4-b72e7c9bbfd9")
+		(uuid "756ca576-7882-45fa-87b2-93bcd6d3ba8d")
 	)
 	(fp_rect
 		(start -1.52 -0.84)
@@ -120,11 +120,14 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "9b58bd44-d7fc-4243-9fe0-7b080e408fbc")
+		(uuid "33d7f5e0-7258-47fb-a68e-7451932e927f")
 	)
 	(fp_poly
 		(pts
-			(xy -0.8 0.4) (xy -0.8 -0.4) (xy 0.8 -0.4) (xy 0.8 0.4)
+			(xy -0.8 0.4)
+			(xy -0.8 -0.4)
+			(xy 0.8 -0.4)
+			(xy 0.8 0.4)
 		)
 		(stroke
 			(width 0.1)
@@ -132,12 +135,12 @@
 		)
 		(fill no)
 		(layer "F.Fab")
-		(uuid "309c521e-75b2-4269-a11c-195900a3393f")
+		(uuid "e2143124-8413-4c04-8a7a-5c3b363f68c0")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "35744b58-899b-4445-8c25-baa69ac6965f")
+		(uuid "d8a1529d-b3af-45ec-be11-7b67b1b8e27d")
 		(effects
 			(font
 				(size 0.290909 0.290909)
@@ -151,7 +154,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "12745b21-784a-47a3-b421-5eef63c28145")
+		(uuid "07a5fea7-523f-4756-a424-5717d3c780d8")
 	)
 	(pad "2" smd rect
 		(at 0.7 0)
@@ -159,7 +162,7 @@
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "4a0a3175-b4a9-45e5-9d39-87f541be08d7")
+		(uuid "901d7d27-0ffe-4b96-9cec-c25e680a2fd3")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/C0603_L1.6-W0.8-H0.8_f9918dd3.step"
