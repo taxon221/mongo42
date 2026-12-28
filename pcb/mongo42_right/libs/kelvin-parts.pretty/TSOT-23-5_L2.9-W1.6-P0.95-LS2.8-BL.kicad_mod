@@ -183,7 +183,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/TSOT-23-5_L2.9-W1.6-H1.00-LS2.8-P0.95_c8991fbb.step"
 		(offset
-			(xyz -1.213 3.506 -0.051)
+			(xyz 0 0 -0.051)
 		)
 		(scale
 			(xyz 1 1 1)

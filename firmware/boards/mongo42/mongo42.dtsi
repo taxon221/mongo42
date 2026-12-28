@@ -42,16 +42,6 @@
         compatible = "zmk,wired-split";
         device = <&uart0>;
     };
-
-    split_inputs {
-        #address-cells = <1>;
-        #size-cells = <0>;
-
-        pad_link: trackpad@0 {
-            compatible = "zmk,input-split";
-            reg = <0>;
-        };
-    };
 };
 
 &adc { status = "okay"; };
@@ -69,15 +59,6 @@ zephyr_udc0: &usbd { status = "okay"; };
     pinctrl-0 = <&link_default>;
     pinctrl-1 = <&link_sleep>;
     pinctrl-names = "default", "sleep";
-};
-
-&i2c0 {
-    status = "okay";
-    compatible = "nordic,nrf-twim";
-    pinctrl-0 = <&i2c0_default>;
-    pinctrl-1 = <&i2c0_sleep>;
-    pinctrl-names = "default", "sleep";
-    clock-frequency = <I2C_BITRATE_FAST>;
 };
 
 /* Same layout as the nice!nano bootloader (SoftDevice s140 v6). */

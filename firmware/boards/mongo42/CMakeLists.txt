@@ -1,0 +1,5 @@
+if(CONFIG_BOARD_MONGO42_RIGHT)
+  zephyr_library()
+  zephyr_library_include_directories(${APPLICATION_SOURCE_DIR}/include)
+  zephyr_library_sources(block.c screen.c pix.c touchpad.c)
+endif()

@@ -1,0 +1,235 @@
+(footprint "CONN-SMD_A1251WR-S-2P"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for A1251WR-S-2P, LCSC C225111")
+	(tags "Wire To Board / Wire To Wire Connector C225111")
+	(property "Reference" "REF**"
+		(at 0 -3.35 0)
+		(layer "F.SilkS")
+		(uuid "a314ed86-1430-4a55-9633-a4b078cb1d57")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CONN-SMD_A1251WR-S-2P"
+		(at 0 4.68 0)
+		(layer "F.Fab")
+		(uuid "4ec5d6bf-4bb8-435e-bfa3-38092a0e52dd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "92e3e71c-ffc1-4ddf-956e-8f7397dca875")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16d3c9cc-0318-42c0-ae5a-05c62a6d15a7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3.875 -1.524)
+		(end -1.256 -1.524)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "40b72bc1-4859-458c-9728-a2a081abd0ff")
+	)
+	(fp_line
+		(start -3.875 -0.4312)
+		(end -3.875 -1.524)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6d5dcebd-5e97-4ada-b9fc-2238566dcfc6")
+	)
+	(fp_line
+		(start -3.875 3.75)
+		(end -3.875 3.3311)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "abff7450-7bdd-4c6e-8fde-213ed18cc6ec")
+	)
+	(fp_line
+		(start 1.2563 -1.524)
+		(end 3.875 -1.524)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "1f38d76b-55c0-4b4f-8d94-acb49ca161a5")
+	)
+	(fp_line
+		(start 3.875 -1.45)
+		(end 3.875 -0.4312)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "39e06c0a-415e-434a-84c3-6789b3a2537e")
+	)
+	(fp_line
+		(start 3.875 3.3311)
+		(end 3.875 3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "a643c204-db2e-45bf-878d-423e6b00aeb1")
+	)
+	(fp_line
+		(start 3.875 3.75)
+		(end -3.875 3.75)
+		(stroke
+			(width 0.254)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "84aad11f-2b06-4087-af80-a114970ee8e0")
+	)
+	(fp_circle
+		(center 1.68 -2.25)
+		(end 1.83 -2.25)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "98f247f5-29ba-47e7-a6c3-ddd64bb2881b")
+	)
+	(fp_circle
+		(center 1.72 -2.29)
+		(end 1.87 -2.29)
+		(stroke
+			(width 0.3)
+			(type default)
+		)
+		(fill no)
+		(layer "Dwgs.User")
+		(uuid "c2309e62-bb02-4615-9a47-96bcae6a6a04")
+	)
+	(fp_rect
+		(start -4.58 -2.55)
+		(end 4.58 3.88)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "46015f9f-9e9b-491a-9f29-6a7bcfa30684")
+	)
+	(fp_poly
+		(pts
+			(xy -2.17 0.08)
+			(xy -2.16 -0.9)
+			(xy 2.18 -0.91)
+			(xy 2.17 0.11)
+			(xy 3.59 0.15)
+			(xy 3.73 3.03)
+			(xy 2.11 2.98)
+			(xy 2.13 3.38)
+			(xy -2.16 3.38)
+			(xy -2.16 2.99)
+			(xy -3.82 2.94)
+			(xy -3.83 0.07)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "05607602-6ef2-4695-a7c7-ecdb9090b010")
+	)
+	(fp_text user "${REFERENCE}"
+		(at -0.05 1.235 0)
+		(layer "F.Fab")
+		(uuid "f89f3f6a-64d5-443f-9db6-d23bc62e2cca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at 0.625 -1.45)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "f8d19c6f-f3ae-45e2-acd0-b53e208749e1")
+	)
+	(pad "2" smd rect
+		(at -0.625 -1.45)
+		(size 0.8 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "a0ee3958-f19d-45ac-b808-0013496b91a2")
+	)
+	(pad "3" smd rect
+		(at -3.125 1.45)
+		(size 2.4 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "bad55325-1aba-448c-822b-14193ddf02bf")
+	)
+	(pad "4" smd rect
+		(at 3.125 1.45)
+		(size 2.4 3.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "1ea33d3c-360f-473e-becf-45f9fd9ba287")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/CONN-SMD_MX1.25-WS-2P_b0e52a8d.step"
+		(offset
+			(xyz 0.625 -1.245 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

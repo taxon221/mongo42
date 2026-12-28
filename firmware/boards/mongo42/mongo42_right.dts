@@ -3,10 +3,14 @@
 / {
     model = "MONGO-42 right";
     compatible = "mongo42,right";
+
+    pad_listener {
+        compatible = "zmk,input-listener";
+        device = <&tps43>;
+    };
 };
 
 &default_transform { col-offset = <6>; };
-&pad_link { device = <&tps43>; };
 
 &kscan0 {
     col-gpios
@@ -25,8 +29,8 @@
         ;
 };
 
-/* Low when the other half is plugged in, by magnets or by cable. */
-&wired_split { detect-gpios = <&gpio0 22 (GPIO_ACTIVE_LOW | GPIO_PULL_UP)>; };
+/* Low when the other half is plugged in, straight or through the block. */
+&wired_split { detect-gpios = <&gpio0 22 GPIO_ACTIVE_LOW>; };
 
 &pinctrl {
     link_default: link_default {
@@ -61,11 +65,24 @@
 };
 
 &i2c0 {
+    status = "okay";
+    compatible = "nordic,nrf-twim";
+    pinctrl-0 = <&i2c0_default>;
+    pinctrl-1 = <&i2c0_sleep>;
+    pinctrl-names = "default", "sleep";
+    clock-frequency = <I2C_BITRATE_FAST>;
+
+    block: block@3c {
+        compatible = "mongo42,block";
+        reg = <0x3c>;
+        power-gpios = <&gpio0 12 GPIO_ACTIVE_LOW>;
+        detect-gpios = <&gpio0 7 GPIO_ACTIVE_LOW>;
+    };
+
     tps43: iqs5xx@74 {
         compatible = "azoteq,iqs5xx";
         reg = <0x74>;
-        reset-gpios = <&gpio0 12 GPIO_ACTIVE_LOW>;
-        rdy-gpios = <&gpio1 9 GPIO_ACTIVE_HIGH>;
+        rdy-gpios = <&gpio1 9 (GPIO_ACTIVE_HIGH | GPIO_PULL_DOWN)>;
         switch-xy;
         one-finger-tap;
         two-finger-tap;

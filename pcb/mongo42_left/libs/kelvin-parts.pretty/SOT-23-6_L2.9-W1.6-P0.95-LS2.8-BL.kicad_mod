@@ -181,7 +181,7 @@
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95_9bf3d083.step"
 		(offset
-			(xyz -0.965 -0.838 0.049)
+			(xyz 0 0 0.049)
 		)
 		(scale
 			(xyz 1 1 1)

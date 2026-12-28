@@ -1,4 +1,4 @@
-if BOARD_MONGO42_LEFT
+if BOARD_MONGO42_RIGHT
 
 config ZMK_KEYBOARD_NAME
     default "MONGO-42"
@@ -6,7 +6,16 @@ config ZMK_KEYBOARD_NAME
 config ZMK_SPLIT_ROLE_CENTRAL
     default y
 
-config ZMK_DISPLAY
+config I2C
+    default y
+
+config INPUT
+    default y
+
+config ZMK_POINTING
+    default y
+
+config ZMK_WPM
     default y
 
 endif
@@ -18,15 +27,6 @@ config ZMK_SPLIT
 
 config BT_CTLR
     default BT
-
-config I2C
-    default y
-
-config INPUT
-    default y
-
-config ZMK_POINTING
-    default y
 
 config ZMK_SLEEP
     default y

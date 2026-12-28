@@ -140,70 +140,48 @@
 			)
 		)
 	)
-	(symbol "PinMagnetic_1x05"
+	(symbol "PinMagnetic_1x08"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
 		(property "Reference" "J"
-			(at 0 6.35 0)
+			(at 0 12.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Value" "HC-CX-PH254-1x5PW-4050B"
-			(at 0 -8.89 0)
+		(property "Value" "PinMagnetic_1x08"
+			(at 0 -12.7 0)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
 			)
 		)
-		(property "Footprint" "Mongo42:PinMagnetic_1x05_P2.54mm"
+		(property "Footprint" "Mongo42:PinMagnetic_1x08_P2.54mm"
 			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
-				) hide
+				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/product-detail/C56314283.html"
+		(property "Datasheet" ""
 			(at 0 0 0)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)
-				) hide
+				)
 			)
 		)
-		(property "MPN" "HC-CX-PH254-1x5PW-4050B"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "Manufacturer" "Hong Cheng"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(property "LCSC" "C56314283"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				) hide
-			)
-		)
-		(symbol "PinMagnetic_1x05_0_1"
+		(symbol "PinMagnetic_1x08_0_1"
 			(rectangle
-				(start -2.54 5.08)
-				(end 2.54 -7.62)
+				(start -2.54 10.16)
+				(end 2.54 -10.16)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -213,11 +191,11 @@
 				)
 			)
 		)
-		(symbol "PinMagnetic_1x05_1_1"
+		(symbol "PinMagnetic_1x08_1_1"
 			(pin passive line
-				(at -5.08 3.81 0)
+				(at -5.08 8.89 0)
 				(length 2.54)
-				(name "P1"
+				(name "1"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -233,9 +211,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 1.27 0)
+				(at -5.08 6.35 0)
 				(length 2.54)
-				(name "P2"
+				(name "2"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -251,9 +229,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -1.27 0)
+				(at -5.08 3.81 0)
 				(length 2.54)
-				(name "P3"
+				(name "3"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -269,9 +247,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -3.81 0)
+				(at -5.08 1.27 0)
 				(length 2.54)
-				(name "P4"
+				(name "4"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -287,9 +265,9 @@
 				)
 			)
 			(pin passive line
-				(at -5.08 -6.35 0)
+				(at -5.08 -1.27 0)
 				(length 2.54)
-				(name "P5"
+				(name "5"
 					(effects
 						(font
 							(size 1.0 1.0)
@@ -297,6 +275,60 @@
 					)
 				)
 				(number "5"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -3.81 0)
+				(length 2.54)
+				(name "6"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -6.35 0)
+				(length 2.54)
+				(name "7"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -8.89 0)
+				(length 2.54)
+				(name "8"
+					(effects
+						(font
+							(size 1.0 1.0)
+						)
+					)
+				)
+				(number "8"
 					(effects
 						(font
 							(size 1.0 1.0)

@@ -1,0 +1,204 @@
+(footprint "SOD-123_L2.8-W1.8-LS3.7-RD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Land pattern for B5819W, LCSC C64885")
+	(tags "Schottky Barrier Diodes (SBD) C64885")
+	(property "Reference" "REF**"
+		(at 0 -1.95 0)
+		(layer "F.SilkS")
+		(uuid "a2846448-c211-4751-80c4-7b1bf8b46913")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SOD-123_L2.8-W1.8-LS3.7-RD"
+		(at 0 1.95 0)
+		(layer "F.Fab")
+		(uuid "ac725e21-dfca-49aa-a09a-f78d8e98177c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fc164367-5051-4cb9-ac83-299e7c7de799")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5b30ac3-7e4b-45e0-a068-e773e00a632a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.4062 -0.8662)
+		(end 1.4062 -0.8662)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "fdca1b7b-a22f-4823-85f8-92d36f4fb0af")
+	)
+	(fp_line
+		(start -1.4062 0.8662)
+		(end 1.4062 0.8662)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ef7cfcb6-4221-4f26-9dcd-0d4042ab6c3c")
+	)
+	(fp_line
+		(start -0.97 -0.8662)
+		(end -0.97 0.8662)
+		(stroke
+			(width 0.1524)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "92af8b9c-497b-48dd-a3f3-2b7209c9e0f4")
+	)
+	(fp_line
+		(start -0.8271 -0.8662)
+		(end -0.8271 0.8662)
+		(stroke
+			(width 0.152)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "03c1e0e0-b8ec-4f60-b042-5d8120462b7c")
+	)
+	(fp_poly
+		(pts
+			(xy -2.03 -0.095)
+			(xy -2.03 0.095)
+			(xy -1.2718 0.095)
+			(xy -1.2718 -0.095)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "66732a99-702d-4f04-ae96-35bf07a3200a")
+	)
+	(fp_poly
+		(pts
+			(xy 1.651 -0.635)
+			(xy 1.651 0.629)
+			(xy 1.4614 0.629)
+			(xy 1.4614 -0.635)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "5a732783-d87a-4111-9e57-e7700bbee540")
+	)
+	(fp_poly
+		(pts
+			(xy 1.935 -0.0978)
+			(xy 1.935 0.0918)
+			(xy 1.177 0.0918)
+			(xy 1.177 -0.0978)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "Dwgs.User")
+		(uuid "de5d207d-3f3d-43e0-b6d5-42dcdac775b1")
+	)
+	(fp_rect
+		(start -2.42 -1.15)
+		(end 2.42 1.15)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "d04268c9-c66f-422a-9c0c-da7e74176ced")
+	)
+	(fp_poly
+		(pts
+			(xy -1.4 0.9)
+			(xy -1.4 -0.9)
+			(xy 1.4 -0.9)
+			(xy 1.4 0.9)
+		)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "3484672c-94ff-481e-9d47-1e1b7b2e2f0f")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "77168b5d-937a-4888-82cb-b3647a4e85a9")
+		(effects
+			(font
+				(size 0.50909 0.50909)
+				(thickness 0.076363)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -1.6924 0)
+		(size 0.95 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "099dfc8a-afef-4f51-97e8-68a12c504ad9")
+	)
+	(pad "2" smd rect
+		(at 1.6924 0)
+		(size 0.95 1.15)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_paste_margin 0)
+		(thermal_bridge_angle 0)
+		(uuid "55ed99df-2ec6-453b-845f-828f1921c31c")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/libs/kelvin-parts.3dshapes/SOD-123_L2.8-W1.8-LS3.7-RD_39d20e9e.step"
+		(offset
+			(xyz 0 0 0.55)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,18 @@
+description: |
+  MONGO-42 middle block: a 128 x 64 SH1106 screen that can be unplugged at any time.
+  The same power switch feeds the touchpad.
+
+compatible: "mongo42,block"
+
+include: i2c-device.yaml
+
+properties:
+  power-gpios:
+    type: phandle-array
+    required: true
+    description: Switches 3.3 V to the block
+
+  detect-gpios:
+    type: phandle-array
+    required: true
+    description: Active while the block is attached
