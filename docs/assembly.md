@@ -23,14 +23,15 @@ Send the `.hex` from `firmware/dist/` with the order. Without it the boards will
 | Qty | Part |
 | ---: | --- |
 | 1 | Azoteq TPS43-201A-S touchpad |
-| 1 | Ribbon, GCT `05-06-D-0030-A-4-06-4-G` |
-| 2 | LiPo for the halves, protected, 302030 or smaller (max 3.5 × 20 × 30 mm), 1.25 mm 2-pin plug |
-| 1 | LiPo for the middle, protected, 303030 or smaller (max 3.5 × 31 × 34 mm), same plug |
+| 1 | Ribbon, touchpad to middle board: GCT `05-06-D-0030-A-4-06-4-G` |
+| 3 | LiPo battery, protected, 302030 (3 × 20 × 32 mm with its protection board, about 120 mAh), 1.25 mm 2-pin plug |
 | 42 | Choc v1 switches and 1u keycaps (18 × 17 mm spacing) |
 | 8 | Magnets, 10 × 4 × 2 mm, magnetised through the 2 mm |
 | 12 | M2 × 8 thread-forming screws, countersunk (halves) |
 | 4 | M2 × 8 thread-forming screws, low head (block) |
 | 16 | Rubber feet, 8 mm |
+
+The boards charge at 50 mA. Do not use a smaller battery than 100 mAh.
 
 **Check battery polarity before plugging in.** `+` and `−` are marked next to J4; 1.25 mm plugs are sold both ways round.
 
