@@ -1,0 +1,20 @@
+Most of these are easy to swap. The ones I'd hold onto are the nRF52840 chip, the Choc v1 switches and the TPS43 touchpad. I mainly picked parts that LCSC stocks, so PCBWay can assemble the boards. Nothing has been built yet, so this is all from datasheets and design checks.
+
+| Part | Why this one | How tied |
+| --- | --- | --- |
+| **nRF52840** (Ebyte E73 module, one per piece) | Bluetooth and USB in one chip, and ZMK supports it well. It has two hardware serial ports, and the right half needs both. The module already includes the antenna and radio parts. | **Chip: very. Module: not very.** Stock is low (JLC had 84; each keyboard needs 3). Another module means a new layout. |
+| **Kailh Choc v1 + hot-swap sockets** | Low profile, and switches swap without soldering. | **Very.** Key spacing and case are built around them. LCSC had no sockets, so they need another source. |
+| **Azoteq TPS43 touchpad** | Finished module with built-in touch processing, and connects over I²C by ribbon. | **Fairly.** The case opening and firmware are built around it. |
+| **1.3" OLED module** (HS13L03W2C01) | Simple black and white, only 4 pins. | **Somewhat.** Others work, but size and pin order vary. |
+| **8-pin magnetic connectors** (Hong Cheng, 2.54 mm) | Carry power and both serial links in one strip. Rated 3 A, with 1 mm of spring travel. | **Somewhat.** Any matching pair works, but it changes the board and case. Single brand, about 290 in stock. |
+| **MCP73831 charger** | Common and simple; one resistor sets the charge current (50 mA). | **Barely** |
+| **RT9080 3.3 V regulator** | Uses about 2 µA by itself, so standby lasts longer. | **Barely**, if the replacement is also low-power |
+| **AO3401A + B5819W** | Switch between USB and battery power, and stop 5 V flowing back out of the USB port. | **Not at all** |
+| **USBLC6-2, SRV05-4, 500 mA fuse** | Static protection on USB and the exposed contacts, plus short-circuit protection at the joints. | **Not to the parts, but keep the protection** |
+| **USB-C port, power switch, battery plug, resistors, capacitors** | Common LCSC parts. | **Not at all**, though the port and switch line up with case cutouts |
+
+**Where I'd most like a second opinion**
+
+1. **Middle antenna:** it sits under the screen, so Bluetooth range will be worse there.
+2. **Magnetic connectors:** I haven't tested how they hold up to wear, or to being snapped on while powered.
+3. **Batteries:** they're small (about 120 mAh) to keep it thin, and I haven't measured battery life.
