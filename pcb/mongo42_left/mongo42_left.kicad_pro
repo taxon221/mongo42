@@ -541,12 +541,18 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {},
     "netclass_assignments": {
-      "GND": [
+      "+3V3": [
         "Power"
       ],
-      "+3V3": [
+      "/LINK_5V": [
+        "Power"
+      ],
+      "/USB_VBUS": [
+        "Power"
+      ],
+      "/V5": [
         "Power"
       ],
       "/VBAT": [
@@ -555,13 +561,7 @@
       "/VSYS": [
         "Power"
       ],
-      "/V5": [
-        "Power"
-      ],
-      "/USB_VBUS": [
-        "Power"
-      ],
-      "/LINK_5V": [
+      "GND": [
         "Power"
       ]
     },

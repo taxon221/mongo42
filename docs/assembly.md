@@ -9,6 +9,7 @@ Three boards: upload the Gerbers, BOM and CPL from each folder in `pcb/productio
 > SW1–SW21 are Kailh Choc v1 hot-swap sockets (CPG135001S30), on the bottom. Solder sockets only, no switches. CPL position is the midpoint of the two solder pads.
 > Magnetic connectors (left J3, right J3, block J2 and J3) go on the underside, contacts facing out over the board edge. The MPNs differ on purpose: pins on one side, flat contacts on the other.
 > Block DS1: solder the OLED on a 1×4, 2.54 mm pin header, glass facing up, pin 1 = GND.
+> On all three boards, mount the u-blox BMD-340-A-R (U1, LCSC C5456944) on the underside with its PCB antenna facing the top edge of the board.
 > All three boards: after assembly, program `nice_nano_bootloader-0.11.0_s140_6.1.1.hex` through J5 (SWD, nRF52840, chip may need a recover/erase first).
 
 Send the `.hex` from `firmware/dist/` with the order. Without it the boards will not show up over USB.
@@ -50,7 +51,7 @@ The boards charge at 50 mA. Do not use a smaller battery than 100 mAh.
 2. Plug each board into USB and double-tap reset. It should show up as a USB drive; firmware for this revision goes on there.
 3. Halves: drop a switch cap into the tray's slot, notch up. Plug the battery in and lay it on the board, lower the board so the switch lever sits in the cap's notch, add the shell, then fit six countersunk screws from the top.
 4. Block: put the shell over the board, bring the ribbon from J6 up through the opening, connect the touchpad and drop it in. Turn it over, plug the battery in and tape it to the board where it says BATTERY HERE. Drop a switch cap into the tray, add the tray and four screws from below.
-5. Test the screen and touchpad, then stick on the two covers.
+5. Test the screen and touchpad, then stick on the two covers. Check Bluetooth range with the block assembled, since the OLED overlaps part of the antenna area.
 6. Push in switches and keycaps, and add the feet.
 
 ## Port and switch
