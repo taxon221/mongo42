@@ -1,0 +1,31 @@
+MONGO-42 R10 PCB fabrication and assembly
+
+Order setup
+1. Extract this archive. Start one RFQ per board at https://www.lcsc.com/pcba.
+2. For each of left, right, and block, upload its Gerbers.zip in the PCB step.
+   Enable PCB assembly and upload the matching BOM.csv and CPL.csv in the assembly step.
+3. Set rigid FR-4, four copper layers, 1.6 mm thickness, 1 oz copper, and ENIG finish.
+   Select Standard PCBA and both assembly sides. All three BOMs include through-hole parts.
+4. Request fab-supplied assembly rails and fiducials. The center block is 43.70 x 80.80 mm.
+   It needs a supplier panel at least 70 x 70 mm for Standard PCBA. Request a routed panel
+   with clearance for the overhanging magnetic connector bodies. Preserve the final board outline.
+5. Review the exact part matches and the placement preview before releasing the order.
+
+Assembly notes for the RFQ
+- Omit SW1-SW21 on the left and right boards. The Gerbers retain the socket lands and drills.
+  The bottom paste layers omit the two stencil apertures for each Choc socket.
+- Mount each U1 BMD-340-A-R on the bottom with its PCB antenna facing the top edge of the board.
+- The magnetic connectors go on the bottom with their contacts facing out over the edge.
+  Left J3 and block J3 use C56314286. Right J3 and block J2 use C56314414.
+- On the block, hand-solder the 1x4 HDR1 header on the top at DS1's four through-holes, then
+  solder DS1 onto the header with the glass facing up. Pin 1 is GND. HDR1 and DS1 share the
+  same four holes. The CPL locates HDR1 at the pin-row midpoint and DS1 at its pin-1 origin.
+- J5 is an unpopulated SWD footprint. If programming is part of the assembly quote, provide
+  nice_nano_bootloader-0.11.0_s140_6.1.1.hex from this archive for U1 on all three boards.
+  From J5 pin 1 to pin 5, the order is 3V3, SWDIO, SWCLK, RESET, GND.
+
+LCSC RFQ upload guide
+https://www.lcsc.com/help-center/pcba/pcb-pcba-get-quotation
+
+Assembly capabilities and panel dimensions
+https://jlcpcb.com/capabilities/pcb-assembly-capabilities

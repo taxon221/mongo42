@@ -11275,7 +11275,7 @@
 		(uuid "40187b20-5272-555d-96db-5e372eacaf48")
 		(at 185.4 99.4)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C4"
 			(at -1.2 -1.5 0)
 			(layer "B.SilkS")
@@ -11301,7 +11301,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71A106KA73-01.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11314,7 +11314,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10V 10uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11327,7 +11327,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C2959727"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11340,7 +11340,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "GRM188Z71A106KA73D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11353,7 +11353,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -11490,7 +11490,7 @@
 		(uuid "444df8fc-7353-5f0b-8c56-6a9513b8c357")
 		(at 186 86.7 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C9"
 			(at 2.4 0 0)
 			(layer "B.SilkS")
@@ -13039,7 +13039,7 @@
 		(uuid "5a9816b1-6ff9-5153-85df-4540cb42eb7d")
 		(at 190 90.6)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C2"
 			(at 0 -1.5 0)
 			(layer "B.SilkS")
@@ -14629,7 +14629,7 @@
 		(uuid "71ba6b06-d196-5cb5-a152-bb50ad99bf87")
 		(at 177.6 84.4 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C7"
 			(at 0 -1.8 0)
 			(layer "B.SilkS")
@@ -14844,7 +14844,7 @@
 		(uuid "72a1f79c-c584-5f4a-801f-4ea58adf2e93")
 		(at 185.4 101.3)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C5"
 			(at 0 0 0)
 			(layer "B.Fab")
@@ -14870,7 +14870,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71A106KA73-01.pdf"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -14883,7 +14883,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10V 10uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -14896,7 +14896,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C2959727"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -14909,7 +14909,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "GRM188Z71A106KA73D"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -14922,7 +14922,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -15543,7 +15543,7 @@
 		(uuid "85bd98a2-f715-5f12-9198-ce211f2b5e29")
 		(at 183.8 86.7 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C10"
 			(at 2.4 0 0)
 			(layer "B.SilkS")
@@ -15758,7 +15758,7 @@
 		(uuid "89aa8dc0-b2f5-557c-96b5-8c725a2739e5")
 		(at 186 92.7)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C3"
 			(at -2.4 -3.6 0)
 			(layer "B.SilkS")
@@ -18460,7 +18460,7 @@
 		(uuid "cc93ead5-0f7b-5a42-bde2-cec8adf8a5ac")
 		(at 179.4 78.6 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C1"
 			(at 0 0 90)
 			(layer "B.Fab")
@@ -19129,7 +19129,7 @@
 		(uuid "cea3522e-907f-595a-8786-b6dd91e6e04e")
 		(at 192.8 86.7 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C8"
 			(at 0 1.8 0)
 			(layer "B.SilkS")
@@ -21127,7 +21127,7 @@
 		(uuid "eadcb3b2-0867-5836-b425-594eee4ad8f9")
 		(at 179.4 82.6 90)
 		(descr "Land pattern for CC0603KRX7R9BB104, LCSC C14663")
-		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C19702 C1642 C92671 C19666 C69335 C29936")
+		(tags "Multilayer Ceramic Capacitors MLCC - SMD/SMT C14663 C15849 C2959727 C1642 C92671 C19666 C69335 C29936")
 		(property "Reference" "C6"
 			(at -1.5 1.8 0)
 			(layer "B.SilkS")

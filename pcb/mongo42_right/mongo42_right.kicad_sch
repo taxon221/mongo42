@@ -6050,7 +6050,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "kelvin-parts:CL10A106KP8NNNC"
+		(symbol "kelvin-parts:GRM188Z71A106KA73D"
 			(pin_numbers
 				(hide yes)
 			)
@@ -6093,7 +6093,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+			(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71A106KA73-01.pdf"
 				(at 0 -10.16 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6104,7 +6104,7 @@
 					)
 				)
 			)
-			(property "Description" "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+			(property "Description" "10V 10uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 				(at 0 -12.7 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6115,7 +6115,7 @@
 					)
 				)
 			)
-			(property "LCSC" "C19702"
+			(property "LCSC" "C2959727"
 				(at 0 -15.24 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6126,7 +6126,7 @@
 					)
 				)
 			)
-			(property "MPN" "CL10A106KP8NNNC"
+			(property "MPN" "GRM188Z71A106KA73D"
 				(at 0 -17.78 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6137,7 +6137,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Samsung Electro-Mechanics"
+			(property "Manufacturer" "Murata"
 				(at 0 -20.32 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6170,7 +6170,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT C19702 0603 Samsung Electro-Mechanics"
+			(property "ki_keywords" "Multilayer Ceramic Capacitors MLCC - SMD/SMT C2959727 0603 Murata"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6192,7 +6192,7 @@
 					)
 				)
 			)
-			(symbol "CL10A106KP8NNNC_0_1"
+			(symbol "GRM188Z71A106KA73D_0_1"
 				(polyline
 					(pts
 						(xy -0.508 0)
@@ -6246,7 +6246,7 @@
 					)
 				)
 			)
-			(symbol "CL10A106KP8NNNC_1_1"
+			(symbol "GRM188Z71A106KA73D_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 2.54)
@@ -22214,7 +22214,7 @@
 		(uuid "a537ab27-da0b-508b-a008-698f0a10a503")
 	)
 	(symbol
-		(lib_id "kelvin-parts:CL10A106KP8NNNC")
+		(lib_id "kelvin-parts:GRM188Z71A106KA73D")
 		(at 307.34 228.6 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22249,7 +22249,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71A106KA73-01.pdf"
 			(at 307.34 228.6 90)
 			(hide yes)
 			(effects
@@ -22258,7 +22258,7 @@
 				)
 			)
 		)
-		(property "Description" "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10V 10uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 307.34 228.6 90)
 			(hide yes)
 			(effects
@@ -22267,7 +22267,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C2959727"
 			(at 307.34 228.6 90)
 			(hide yes)
 			(effects
@@ -22276,7 +22276,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "GRM188Z71A106KA73D"
 			(at 307.34 228.6 90)
 			(hide yes)
 			(effects
@@ -22285,7 +22285,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata"
 			(at 307.34 228.6 90)
 			(hide yes)
 			(effects
@@ -22922,7 +22922,7 @@
 		(uuid "29cfa5db-0221-53cb-9fdd-8141321b7101")
 	)
 	(symbol
-		(lib_id "kelvin-parts:CL10A106KP8NNNC")
+		(lib_id "kelvin-parts:GRM188Z71A106KA73D")
 		(at 518.16 193.04 270)
 		(unit 1)
 		(exclude_from_sim no)
@@ -22957,7 +22957,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_Samsung-Electro-Mechanics-CL10A106KP8NNNC_C19702.pdf"
+		(property "Datasheet" "https://search.murata.co.jp/Ceramy/image/img/A01X/G101/ENG/GRM188Z71A106KA73-01.pdf"
 			(at 518.16 193.04 90)
 			(hide yes)
 			(effects
@@ -22966,7 +22966,7 @@
 				)
 			)
 		)
-		(property "Description" "10V 10uF X5R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
+		(property "Description" "10V 10uF X7R ±10% 0603 Multilayer Ceramic Capacitors MLCC - SMD/SMT ROHS"
 			(at 518.16 193.04 90)
 			(hide yes)
 			(effects
@@ -22975,7 +22975,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" "C2959727"
 			(at 518.16 193.04 90)
 			(hide yes)
 			(effects
@@ -22984,7 +22984,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10A106KP8NNNC"
+		(property "MPN" "GRM188Z71A106KA73D"
 			(at 518.16 193.04 90)
 			(hide yes)
 			(effects
@@ -22993,7 +22993,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Samsung Electro-Mechanics"
+		(property "Manufacturer" "Murata"
 			(at 518.16 193.04 90)
 			(hide yes)
 			(effects
