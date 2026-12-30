@@ -561,7 +561,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "410e1011-d735-4ff7-bbd9-3b06eac1232e")
+			(uuid "ee912c03-c6ae-47ee-b28a-cd03d5d7080d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -572,7 +572,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6a6e75ab-6ba4-43e1-8c19-b50c1e535c5d")
+			(uuid "9ea2a34b-e8a9-4754-b366-5a7abf367b69")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1662,7 +1662,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e6a6feb2-230a-4835-8d5a-9f5e5545d3c3")
+			(uuid "bc6afe07-2371-45af-8ba9-d9e569324a5a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1673,7 +1673,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "7c05e9ba-cee2-4ba3-ace7-8ece27966fb4")
+			(uuid "b13cfcb2-a05e-47c6-909e-efa2fd47deaa")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3152,7 +3152,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "2ec267df-48d2-4dd2-bd7d-ced514839403")
+			(uuid "7fcadc86-932d-44af-821b-a4872277c625")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3163,7 +3163,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "fda7a670-b1a9-419e-bb34-e57227bc3013")
+			(uuid "d1f56a1c-b78d-4a68-8857-bf9971dfeb6f")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5937,7 +5937,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "62b1a1c9-da11-4a71-b1b8-10bc2348adf7")
+			(uuid "d7f00f78-6580-402c-901b-c99ad49fbc94")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8823,7 +8823,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Value" "10k"
+		(property "Value" "20k"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8836,7 +8836,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2206010045_UNI-ROYAL-Uniroyal-Elec-0603WAF1002T5E_C25804.pdf"
+		(property "Datasheet" "https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C4184"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8849,7 +8849,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Description" "-55°C~+155°C 100mW 10kΩ 75V Thick Film Resistor ±1% ±100ppm/°C 0603 Chip Resistor - Surface Mount ROHS"
+		(property "Description" "-55°C~+155°C 100mW 20kΩ 75V Thick Film Resistor ±1% ±100ppm/°C 0603 Chip Resistor - Surface Mount ROHS"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8862,7 +8862,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C4184"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -8875,7 +8875,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0603WAF2002T5E"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -10109,7 +10109,7 @@
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5dd811e9-1cc4-4762-b53b-3cd82ea3a77f")
+			(uuid "b1e3f6ab-ef9f-45c6-b1f6-6861a298cad9")
 			(effects
 				(font
 					(size 1.27 1.27)
